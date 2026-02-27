@@ -1,4 +1,4 @@
-package org.ikigaidigital;
+package org.ikigaidigital.domain.model;
 
 public class TimeDeposit {
     private int id;
@@ -14,20 +14,12 @@ public class TimeDeposit {
     }
 
     public int getId() { return id; }
-
-    public String getPlanType() {
-        return planType;
-    }
-
-    public Double getBalance() {
-        return balance;
-    }
-
-    public int getDays() {
-        return days;
-    }
+    public String getPlanType() { return planType; }
+    public Double getBalance() { return balance; }
+    public int getDays() { return days; }
 
     public void setBalance(Double balance) {
         this.balance = balance;
     }
+
 }
